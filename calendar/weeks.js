@@ -679,10 +679,10 @@ const WEEKS = [
     }
   },
   {
-    id: "nov-23", n: 9, tab: "Nov 23", range: "Nov 23 to 27", state: "Planned",
+    id: "nov-23", n: 9, tab: "Nov 23", range: "Nov 23 to 28", state: "Planned",
     theme: "Black Friday Week with Dr. Jesse Cook",
-    cover: { big: "NOV 23", to: "TO NOV 27", year: "2026" },
-    summary: "Black Friday is here. One post a day, Tuesday to Friday, all four from Dr. Jesse Cook's Missouri shoot: a real chiropractor on why calls get missed and what fixed it. Every post asks for one thing, comment DEMO, and posts as a collab with @dr.jesse_cook.",
+    cover: { big: "NOV 23", to: "TO NOV 28", year: "2026" },
+    summary: "Black Friday is here. One post a day, Tuesday to Friday, all four from Dr. Jesse Cook's Missouri shoot: a real chiropractor on why calls get missed and what fixed it. Every post asks for one thing, comment DEMO, and posts as a collab with @dr.jesse_cook. Saturday adds a bonus: a behind-the-scenes teaser from Dr. Rita's winning office at Breeze Orthodontics.",
     glanceNote: "Real doctors beat talking heads, so Black Friday week is all Dr. Jesse. Each reel names one problem every chiro and dental office has (missed calls, a slammed front desk, too many logins) and ends on the Black Friday deal. Every DEMO comment gets the booking link by DM.",
     media: "media/w6/",
     days: [
@@ -765,6 +765,22 @@ const WEEKS = [
         tags: "#GoogleReviews #ReviewChallenge #Chiropractic #DentalPractice #Orthodontics #PracticeGrowth #Adit",
         manychat: "CHALLENGE flow: every CHALLENGE comment gets the $10,000 Review Challenge sign-up questions by DM.",
         notes: ["Scheduled in Metricool (Nov 27): Instagram as a collab with @dr.jesse_cook, @cook_chiropractic and @drritasmiles at 6:55 AM PT, Facebook Reel 10:00, TikTok 10:30, LinkedIn 11:00, YouTube Short 4:00 PM.", "Light cover used as the thumbnail on every platform."],
+        ask: "Comment CHALLENGE" },
+      { id: "sat", day: "Saturday", short: "Sat", date: "11/28", status: "Posted", format: "Reel · 23s · BTS teaser · 4:30 PM PT · Collab x2",
+        title: "Behind the Scenes at Breeze Orthodontics", bucket: "Challenge / Social Proof", video: true, covers: ["light"],
+        talent: "Dr. Rita Chuang and the Breeze Orthodontics team, with Felipe",
+        drive: "https://drive.google.com/file/d/1PEDugb68rE-g4bCjXZ7TMrnE9G_f9OAK/view",
+        hook: "Behind the scenes at @breezeortho with Dr. Rita 🎬🦷",
+        caption: [
+          "Her office WON the Adit 5-Star Review Challenge and took home a $1,000 gift card 🏆 Stay tuned for the Adit Podcast with Dr. Rita, coming soon 🎙️",
+          "The NEXT challenge starts December 1 with $10,000 in prizes 💰",
+          "Comment CHALLENGE and we'll DM you how to enter 👇🏻"
+        ],
+        thought: "A sneak peek at last challenge's winning office: Dr. Rita, her whole team smiling at the Breeze wall, and the podcast interview being filmed. It proves a real office won, teases the Adit Podcast, and points straight at the Dec 1 challenge three days out.",
+        cta: "Comment CHALLENGE 👇🏻",
+        tags: "#Adit #DentalMarketing #Orthodontics #GoogleReviews #BreezeOrthodontics #DentalPractice",
+        manychat: "Review Challenge: IG Entry Flow is live on every Adit post: anyone who comments gets the challenge entry DM.",
+        notes: ["Posted Sat Nov 28 via Metricool: Instagram Reel at 4:30 PM PT as a collab with @breezeortho and @drritasmiles, then Facebook Reel, TikTok, YouTube Short and LinkedIn at 4:35 PM PT.", "Cover: Adit light cover with the BTS interview shot of Felipe and Dr. Rita at the Breeze wall, camera in view. Set on Instagram from the app.", "Music: Disclosure, Latch (instrumental). Text pop-ups: podcast tease, $1,000 win, Dec 1 challenge with $10,000 in prizes, Comment CHALLENGE."],
         ask: "Comment CHALLENGE" }
     ],
     close: {
