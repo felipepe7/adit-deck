@@ -96,7 +96,8 @@
     "https://facebook.com/847463824059774/posts/1711387727667375",
     "https://www.linkedin.com/feed/update/urn:li:share:7526316030244179969",
     "https://www.tiktok.com/@get_adit/video/7712940798542695694",
-    "https://www.facebook.com/reel/840929622448521/"
+    "https://www.facebook.com/reel/840929622448521/",
+    "https://www.youtube.com/watch?v=8gAZBOG1YKc"
   ],
   "oct-26/mon": {
     "ig": "https://www.instagram.com/p/De_BzIGlSJG/",
@@ -209,13 +210,18 @@
   "nov-23/fri2": {
     "ig": "https://www.instagram.com/reel/DgP8X8it4KJ/",
     "fb": "https://www.facebook.com/reel/2500623103678021/",
-    "tt": "https://www.tiktok.com/@get_adit/video/7712920697315560717"
+    "tt": "https://www.tiktok.com/@get_adit/video/7712920697315560717",
+    "yt": "https://www.youtube.com/watch?v=sc4uAVHDWI0"
   },
   "nov-23/sat": {
     "ig": "https://www.instagram.com/reel/DgTjBbnycdF/",
     "fb": "https://facebook.com/reel/2396438871099556",
     "li": "https://linkedin.com/feed/update/urn:li:ugcPost:7532603301565976576",
-    "yt": "https://www.youtube.com/shorts/9EFXp3rIgJ8",
+    "yt": "https://www.youtube.com/watch?v=9EFXp3rIgJ8",
     "tt": "https://www.tiktok.com/@get_adit/video/7713385686732229902"
+  },
+  "nov-30/mon2": {
+    "ig": "https://www.instagram.com/reel/DgYBLh3zYBX/",
+    "fb": "https://www.facebook.com/reel/1836163910771669/"
   }
 }
