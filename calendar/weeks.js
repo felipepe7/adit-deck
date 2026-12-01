@@ -798,7 +798,7 @@ const WEEKS = [
     id: "nov-30", n: 10, tab: "Nov 30", range: "Nov 30 to Dec 3", state: "Planned",
     theme: "Dr. Jesse, Part Two: Trust, Reviews and Patients Who Come Back",
     cover: { big: "NOV 30", to: "TO DEC 3", year: "2026" },
-    summary: "Four more reels from Dr. Jesse Cook's Missouri shoot, Monday to Thursday, plus Phillip Spain's trade show reel going out live from GNYDM Booth 2914 on Monday. Monday closes Black Friday, Tuesday kicks off the December Review Challenge with his own review story, and Wednesday and Thursday cover retention and no-shows. Every post is a collab with @dr.jesse_cook and ends on one comment word.",
+    summary: "Four more reels from Dr. Jesse Cook's Missouri shoot, Monday to Thursday, plus Phillip Spain's trade show reel going out live from GNYDM Booth 2914 on Monday. Monday closes Black Friday, Tuesday is Arnold's S tier to F tier list from GNYDM (the only post that day), and Wednesday and Thursday cover retention and no-shows. Every Dr. Jesse post is a collab with @dr.jesse_cook and ends on one comment word.",
     glanceNote: "Same doctor, new problems. Last week was about missed calls. This week is what keeps a small-town practice full: trusting AI, Google reviews, patients who drift away and patients who forget. Each reel has its own comment word so we can see which topic pulls the most demo requests.",
     media: "media/w7/",
     days: [
@@ -834,22 +834,25 @@ const WEEKS = [
         manychat: "SOFTWARE: Phillip's original CTA from the reel. Every SOFTWARE comment should get a DM and a reach-out from the team today.",
         notes: ["Final cut (Nov 30): iPhone booth opener with 3, 2, 1 countdown, GNYDM logo top left throughout, Booth 2914 end card.", "Cover: White \"Everything. Connected.\" (Phillip with Adit's feature list), picked by Felipe.", "Published Mon Nov 30 at 10:04 AM PT via Metricool: Instagram Reel, Facebook Reel, TikTok and YouTube Short, White cover set as the thumbnail on every platform."],
         ask: "Comment SOFTWARE" },
-      { id: "tue", day: "Tuesday", short: "Tue", date: "12/1", status: "Ready", format: "Reel · 28s · Doctor story · 10:00 AM PT · Collab · Challenge day 1",
-        title: "How We Placed Near the Top", bucket: "Challenge / Social Proof", video: true, covers: ["light", "dark", "blue"],
-        talent: "Dr. Jesse Cook, Cook Chiropractic",
-        drive: "https://drive.google.com/file/d/18N9z8Cqgc7SfuG5NBn3SRFcZ1P1CMpJI/view?usp=drive_link",
-        hook: "Here's how we almost took 1st place in Adit's Google Review Challenge 🏆",
+      { id: "tue-arnold", day: "Tuesday", short: "Tue", date: "12/1", status: "Scheduled", format: "Reel · 1:44 · Tier list · GNYDM Booth 2914 · 5:30 AM PT",
+        title: "Arnold Rates Dental Trends: S Tier to F Tier", bucket: "Event / Tier List", video: true, covers: ["light", "dark", "blue"],
+        talent: "Arnold Silva, Adit",
+        drive: "https://drive.google.com/file/d/1mjMzwfRUIDPnACh0X_rhqI0edfJ-Iv7K/view",
+        hook: "Arnold rated your favorite dental office tools AND New York City 🗽🦷",
         caption: [
-          "In a small town, reviews are how people decide who to trust. Every review Dr. Jesse's patients left told someone else to go see Dr. Cook.",
-          "He finished near the top of the last challenge, and he wants to thank every patient who helped.",
-          "🏆 The December Review Challenge starts today: $10,000 in prizes, 1 point for every new Google review. Comment REVIEW 👇"
+          "Arnold rated your favorite dental office tools AND New York City, live from the Greater New York Dental Meeting 🗽🦷",
+          "SEO. Google Ads. @pearl.ai. Two-way texting. AI phones. Call tracking. NY pizza. Times Square. One tier list, zero filter. Which ranking would you change? 👇🏻",
+          "Now we need YOUR help 🍕 Drop your favorite food spot in New York in the comments, or tag the place we have to hit next. Best recs might end up on the next tier list.",
+          "Want to see why Adit landed in SSS tier? Comment \"DEMO\" and answer the questions in your DMs.",
+          "📍 Booth 2914 · Javits Center, NYC",
+          "🎥 Filmed and edited by @felipepe7 · @puroflowmedia"
         ],
-        thought: "Day one of the December challenge needs proof that regular practices can win it. A past contender telling his own story is that proof, and it frames reviews as trust, not vanity. It's the most shareable reel of the shoot for other offices.",
-        cta: "Comment REVIEW and a team member will reach out shortly 👇",
-        tags: "#GoogleReviews #Chiropractic #SmallBusiness #PatientTrust #ReviewChallenge #Adit",
-        manychat: "New REVIEW flow: every REVIEW comment gets the December challenge sign-up link plus the demo link by DM. Build and test before Tuesday.",
-        notes: ["Final cut (Nov 25): Adit logo watermark, branded Adit captions, Cook Chiropractic + Adit outro.", "Instagram as a collab with @dr.jesse_cook 10:00 AM PT, Facebook 10:15, LinkedIn 10:30, YouTube Short 10:45. Pin next to the challenge launch reel for the first week of December."],
-        ask: "Comment REVIEW" },
+        thought: "A tier list is built for comments: everyone has an opinion on where SEO or NY pizza should land. Mixing dental tools with New York food and places makes Arnold the guy who rates everything, and the comment ask for NYC recommendations sets up the next tier list.",
+        cta: "Comment DEMO 👇🏻",
+        tags: "#Adit #GNYDM #GreaterNewYorkDentalMeeting #DentalOffice #DentalPractice #DentalMarketing #DentalSoftware #TierList #NYC #NYPizza #TimesSquare #NewYorkFood",
+        manychat: "DEMO: every DEMO comment gets the demo questions by DM.",
+        notes: ["Final cut V7 (Dec 1): Adit NEWS cold open, tier board with split-screen graphics, Times Square drum video, Adit logo for the SSS pick, drone outro with Comment DEMO.", "Cover: Ranking Board (White), picked by Felipe.", "Scheduled Tue Dec 1 via Metricool: Instagram Reel 5:30 AM PT (8:30 AM ET), Facebook Reel 6:30 AM PT, TikTok 7:00 AM PT, YouTube Short 1:00 PM PT. The only Adit post today."],
+        ask: "Comment DEMO" },
       { id: "wed", day: "Wednesday", short: "Wed", date: "12/2", status: "Ready", format: "Reel · 27s · Doctor story · 10:00 AM PT · Collab",
         title: "The Patient Who Quietly Disappears", bucket: "Doctor Story / Retention", video: true, covers: ["light", "dark", "blue"],
         talent: "Dr. Jesse Cook, Cook Chiropractic",
@@ -887,9 +890,9 @@ const WEEKS = [
       kind: "asks",
       title: "What we need from the Adit team",
       items: [
-        { k: "ManyChat", v: "Three new comment words this week: REVIEW (Tue), RETURN (Wed) and REMIND (Thu). Each flow needs its DM copy approved before it posts." },
+        { k: "ManyChat", v: "Two new comment words this week: RETURN (Wed) and REMIND (Thu). Tuesday's tier list uses DEMO. Each flow needs its DM copy approved before it posts." },
         { k: "Collab", v: "Accept the collab invites so all four reels land on both @get_adit and @dr.jesse_cook." },
-        { k: "Challenge", v: "Tuesday's reel is day one of the December Review Challenge. Share it to stories and pin it next to the launch reel." }
+        { k: "Tier list", v: "Tuesday's reel asks for NYC food and place recommendations. Reply to the best ones so they can show up on the next tier list." }
       ],
       next: "Next week: the first Monday leaderboard of the December challenge."
     }
