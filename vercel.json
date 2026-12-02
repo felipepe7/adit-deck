@@ -371,6 +371,26 @@
       "has": [
         {
           "type": "host",
+          "value": "bookashlie.puroflowmedia.com"
+        }
+      ],
+      "dest": "/ashlie/index.html"
+    },
+    {
+      "src": "^/(?!ashlie/)(.*)$",
+      "has": [
+        {
+          "type": "host",
+          "value": "bookashlie.puroflowmedia.com"
+        }
+      ],
+      "dest": "/ashlie/$1"
+    },
+    {
+      "src": "^/$",
+      "has": [
+        {
+          "type": "host",
           "value": "bookkevin.puroflowmedia.com"
         }
       ],
