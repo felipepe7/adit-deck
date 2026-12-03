@@ -79,11 +79,10 @@ const WEEKS = [
     "jump": "Wed",
     "date": "12/9",
     "status": "Planned, awaiting approval",
-    "format": "Reel · 20 to 45s · 5 platforms",
-    "title": "Motivational 1: Money Mindset",
+    "format": "Reel · 25s · 5 platforms",
+    "title": "Power Is Knowledge",
     "bucket": "Motivational",
-    "video": false,
-    "cover": "wed-mot1.jpg",
+    "video": true,
     "times": [
      {
       "k": "ig",
@@ -111,16 +110,18 @@ const WEEKS = [
       "s": "Planned"
      }
     ],
-    "hook": "Joe's strongest line on money mindset, pulled from his Oct 24 talk at the GFI Irvine office.",
+    "hook": "When you look at money, it's not that complex.",
     "caption": [
-     "The caption draft comes with the finished edit."
+     "Money isn't complicated. Most of us were just never taught how it works.",
+     "At 23 I knew nothing about money. I grew up eating tortillas. What changed everything was learning it in a room full of people doing the same thing."
     ],
-    "thought": "One of five short reels built on a single line from Joe's presentation. His line on money mindset carries it, cut on the beat to the full room, the roundtable, networking and handshakes, with a bold one-line title and captions.",
-    "cta": "Added with the edit.",
-    "tags": "",
+    "thought": "Money mindset, in Joe's words. He went from knowing nothing about money at 23 to helping people who earn more than he does, and he learned it in a room like the one on screen. It sells the training, not a paycheck.",
+    "cta": "Power is knowledge. If you're an agent who wants a team that teaches you, come see the room for yourself at the GFI Irvine office.",
+    "tags": "#moneymindset #financialeducation #mindset #financialservices #GFI #Irvine",
     "notes": [
-     "In edit now. The video, caption and Drive link drop in here as soon as the edit is posted in #joe-morales-revisions."
-    ]
+     "Version 2, re-cut with B-roll no other reel uses. The first cut is superseded."
+    ],
+    "drive": "https://drive.google.com/file/d/1N7D8qxB8dHkbPPgjkQpxENXhaGM_0Tqt/view"
    },
    {
     "id": "fri-jason",
@@ -232,11 +233,10 @@ const WEEKS = [
     "jump": "Wed",
     "date": "12/16",
     "status": "Planned, awaiting approval",
-    "format": "Reel · 20 to 45s · 5 platforms",
-    "title": "Motivational 2: His Past",
+    "format": "Reel · 25s · 5 platforms",
+    "title": "Change Our Last Name",
     "bucket": "Motivational",
-    "video": false,
-    "cover": "wed-mot2.jpg",
+    "video": true,
     "times": [
      {
       "k": "ig",
@@ -264,16 +264,15 @@ const WEEKS = [
       "s": "Planned"
      }
     ],
-    "hook": "Joe's strongest line on his past, pulled from his Oct 24 talk at the GFI Irvine office.",
+    "hook": "I didn't grow up privileged. Rice, beans, tortillas and butter.",
     "caption": [
-     "The caption draft comes with the finished edit."
+     "I didn't grow up privileged. Rice, beans, tortillas and butter. That's how I grew up.",
+     "My parents came from Mexico in the 1970s to live the American dream, and they lived it. Building our legacy was up to me."
     ],
-    "thought": "One of five short reels built on a single line from Joe's presentation. His line on his past carries it, cut on the beat to the full room, the roundtable, networking and handshakes, with a bold one-line title and captions.",
-    "cta": "Added with the edit.",
-    "tags": "",
-    "notes": [
-     "In edit now. The video, caption and Drive link drop in here as soon as the edit is posted in #joe-morales-revisions."
-    ]
+    "thought": "Joe's past is the most relatable thing he has. A first-generation agent who wants to build something for the family sees himself in this story and in the room behind it.",
+    "cta": "If you're the one in your family who's ready to change the last name, you don't have to do it alone. Come see the room for yourself at the GFI Irvine office, and follow @joebmorales.",
+    "tags": "#firstgeneration #legacy #americandream #financialservices #GFI #Irvine",
+    "drive": "https://drive.google.com/file/d/1vJ3uOyrYvzTsqYpEATcnSXXPg3whgvIE/view"
    },
    {
     "id": "fri-lane",
@@ -355,11 +354,10 @@ const WEEKS = [
     "jump": "Mon",
     "date": "12/21",
     "status": "Planned, awaiting approval",
-    "format": "Reel · 20 to 45s · 5 platforms",
-    "title": "Motivational 3: Discipline",
+    "format": "Reel · 31s · 5 platforms",
+    "title": "No Easy Route",
     "bucket": "Motivational",
-    "video": false,
-    "cover": "mon-mot3.jpg",
+    "video": true,
     "times": [
      {
       "k": "ig",
@@ -387,16 +385,15 @@ const WEEKS = [
       "s": "Planned"
      }
     ],
-    "hook": "Joe's strongest line on discipline, pulled from his Oct 24 talk at the GFI Irvine office.",
+    "hook": "Everything I was asking around my circle was an employee mindset.",
     "caption": [
-     "The caption draft comes with the finished edit."
+     "Everyone around me had an employee mindset. Then the sheriff's department called to say I was getting approved. I declined.",
+     "At 23 I had a choice: the easy route or the opportunity. 15 years later, everything I saw happened."
     ],
-    "thought": "One of five short reels built on a single line from Joe's presentation. His line on discipline carries it, cut on the beat to the full room, the roundtable, networking and handshakes, with a bold one-line title and captions.",
-    "cta": "Added with the edit.",
-    "tags": "",
-    "notes": [
-     "In edit now. The video, caption and Drive link drop in here as soon as the edit is posted in #joe-morales-revisions."
-    ]
+    "thought": "Discipline as a choice: Joe turned down a steady sheriff's department job at 23 to take the harder road. It speaks to agents weighing safe against possible.",
+    "cta": "If you're an agent who's done with the easy route, come see the room for yourself at the GFI Irvine office.",
+    "tags": "#discipline #mindset #financialservices #insuranceagent #GFI #Irvine",
+    "drive": "https://drive.google.com/file/d/15ako5U8OasehZNfKBdLmFXyXb7rt5dAA/view"
    },
    {
     "id": "wed-green",
@@ -528,11 +525,10 @@ const WEEKS = [
     "jump": "Mon",
     "date": "12/28",
     "status": "Planned, awaiting approval",
-    "format": "Reel · 20 to 45s · 5 platforms",
-    "title": "Motivational 5: Building a Team",
+    "format": "Reel · 26s · 5 platforms",
+    "title": "Join The Movement",
     "bucket": "Motivational",
-    "video": false,
-    "cover": "mon-mot5.jpg",
+    "video": true,
     "times": [
      {
       "k": "ig",
@@ -560,16 +556,18 @@ const WEEKS = [
       "s": "Planned"
      }
     ],
-    "hook": "Joe's strongest line on building a team, pulled from his Oct 24 talk at the GFI Irvine office.",
+    "hook": "72,000 agents in three years. Something that has never been done in financial services.",
     "caption": [
-     "The caption draft comes with the finished edit."
+     "Three years. 72,000 agents. Something that has never been done in financial services.",
+     "We sit down with families, we educate them, and we're building a movement of financial professionals who want to do this the right way."
     ],
-    "thought": "One of five short reels built on a single line from Joe's presentation. His line on building a team carries it, cut on the beat to the full room, the roundtable, networking and handshakes, with a bold one-line title and captions.",
-    "cta": "Added with the edit.",
-    "tags": "",
+    "thought": "Closes the year on the bigger picture: the company's growth and the education-first approach. It invites agents into a team, not a job.",
+    "cta": "If you're an agent looking for a team that's building something real, this might be the opportunity for you. Come see it for yourself at the GFI Irvine office, and follow @joebmorales to stay connected.",
+    "tags": "#GFI #FinancialServices #FinancialProfessionals #TeamBuilding #Leadership #Irvine #JoinTheMovement",
     "notes": [
-     "In edit now. The video, caption and Drive link drop in here as soon as the edit is posted in #joe-morales-revisions."
-    ]
+     "Confirm the 72,000 agents figure before posting."
+    ],
+    "drive": "https://drive.google.com/file/d/1OvErfPR6gZYjyGl7VByfEahiCvE29aDV/view"
    }
   ],
   "close": {
