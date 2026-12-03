@@ -1,23 +1,17 @@
 {
-  "at": "2026-12-02T13:38:54.435Z",
+  "at": "2026-12-03T13:37:24.729Z",
   "autoMatched": [
     {
-      "net": "ig",
-      "url": "https://www.instagram.com/reel/DgazlmBubcu/",
+      "net": "yt",
+      "url": "https://www.youtube.com/watch?v=4Hf8pg64qiw",
       "day": "nov-30/tue-arnold",
-      "score": 0.95
+      "score": 0.45
     },
     {
-      "net": "fb",
-      "url": "https://www.facebook.com/reel/2410239723076461/",
-      "day": "nov-30/tue-arnold",
-      "score": 0.89
-    },
-    {
-      "net": "tt",
-      "url": "https://www.tiktok.com/@get_adit/video/7714424285418360078",
-      "day": "nov-30/tue-arnold",
-      "score": 0.87
+      "net": "yt",
+      "url": "https://www.youtube.com/watch?v=c5jAgO5CDfo",
+      "day": "nov-30/mon2",
+      "score": 0.42
     }
   ],
   "unmatched": []
