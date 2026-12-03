@@ -203,11 +203,10 @@ const WEEKS = [
     "jump": "Mon",
     "date": "12/14",
     "status": "Planned, awaiting approval",
-    "format": "YouTube · long form · about 31 min",
-    "title": "Joe's Full Presentation, GFI Irvine",
+    "format": "YouTube · long form · 29:05 · 4K",
+    "title": "Poor, Hungry and Determined (Full Presentation)",
     "bucket": "Long form",
-    "video": false,
-    "cover": "mon-long.jpg",
+    "video": true,
     "times": [
      {
       "k": "yt",
@@ -215,16 +214,19 @@ const WEEKS = [
       "s": "Planned"
      }
     ],
-    "hook": "Joe's full talk from the Oct 24 GFI Irvine office event, every talking point kept.",
+    "hook": "23 years old, played college football at Ohio University.",
     "caption": [
-     "The YouTube title and description come with the finished edit."
+     "At 23 I had three degrees, a wife and a son, and a job that couldn't pay the bills. I was poor, hungry and determined.",
+     "This is my full talk from our GFI Irvine office event: where I came from, how money really works, and what we're building for families."
     ],
-    "thought": "The long form gives anyone who found Joe through a reel the whole talk in one place. Nothing he says is cut; only the dead air at the start and end is cleaned up, with a title card in Joe's navy and gold.",
-    "cta": "Added with the edit.",
+    "thought": "The whole talk in one place for anyone who found Joe through a reel. Every word he says is kept; only the half word at the very start and the silence after his last line were trimmed. The camera was vertical, so the frame sits centered in 16:9 over a soft blurred fill, with a navy and gold title card, name super and end card.",
+    "cta": "If you want a team that will train you and back you, come visit the office and see it for yourself.",
     "tags": "",
     "notes": [
-     "In edit now. At full quality it will be well over Slack's 1 GB limit, so the review copy is a Drive link."
-    ]
+     "Check before it goes public: product claims around 25:40, agency volume around 10:40, company growth figures around 8:20, and a personal family detail around 2:10.",
+     "A full camera-quality render (150 Mbps) is finishing tonight and replaces this file. YouTube captions (.srt) are on Adrian's PC next to the render."
+    ],
+    "drive": "https://drive.google.com/file/d/1ocd7ouB1OHbHjbizpA7cmiWUMPQ3w5WY/view"
    },
    {
     "id": "wed-mot2",
