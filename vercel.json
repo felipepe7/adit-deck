@@ -445,6 +445,26 @@
         }
       ],
       "dest": "/jovic/$1"
+    },
+    {
+      "src": "^/$",
+      "has": [
+        {
+          "type": "host",
+          "value": "joemorales.puroflowmedia.com"
+        }
+      ],
+      "dest": "/joemorales/index.html"
+    },
+    {
+      "src": "^/(?!joemorales/)(.*)$",
+      "has": [
+        {
+          "type": "host",
+          "value": "joemorales.puroflowmedia.com"
+        }
+      ],
+      "dest": "/joemorales/$1"
     }
   ]
 }
