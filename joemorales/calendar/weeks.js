@@ -453,11 +453,10 @@ const WEEKS = [
     "jump": "Fri",
     "date": "12/25",
     "status": "Planned, awaiting approval",
-    "format": "Reel · 20 to 45s · 5 platforms",
-    "title": "Motivational 4: Football and Sports",
+    "format": "Reel · 22s · 5 platforms",
+    "title": "D1 Mindset",
     "bucket": "Motivational",
-    "video": false,
-    "cover": "fri-mot4.jpg",
+    "video": true,
     "times": [
      {
       "k": "ig",
@@ -485,17 +484,18 @@ const WEEKS = [
       "s": "Planned"
      }
     ],
-    "hook": "Joe's strongest line on football and sports, pulled from his Oct 24 talk at the GFI Irvine office.",
+    "hook": "23 years old, played college football at Ohio University. I was a Division I athlete.",
     "caption": [
-     "The caption draft comes with the finished edit."
+     "I played college football at Ohio University. Division I, very competitive.",
+     "At 23 I had a different kind of PhD: poor, hungry, and determined."
     ],
-    "thought": "One of five short reels built on a single line from Joe's presentation. His line on football and sports carries it, cut on the beat to the full room, the roundtable, networking and handshakes, with a bold one-line title and captions.",
-    "cta": "Added with the edit.",
-    "tags": "",
+    "thought": "Football and sports, Joe's way: the competitive Division I athlete who turned 'poor, hungry and determined' into a career. Former athletes and anyone who misses being on a team see themselves in it.",
+    "cta": "If you're an agent who still has that athlete in you and wants a team that trains and backs you, come see the room for yourself at the GFI Irvine office, and follow @joebmorales.",
+    "tags": "#D1mindset #athletemindset #football #financialservices #GFI #Irvine",
     "notes": [
-     "Christmas Day. Confirm we still post or move it.",
-     "In edit now. The video, caption and Drive link drop in here as soon as the edit is posted in #joe-morales-revisions."
-    ]
+     "Christmas Day. Confirm we still post or move it."
+    ],
+    "drive": "https://drive.google.com/file/d/1KxUoBzE4gaDgLTsPJGo7LfoB5biX1WEe/view"
    }
   ],
   "close": {
