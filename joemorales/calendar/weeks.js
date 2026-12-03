@@ -224,7 +224,7 @@ const WEEKS = [
     "tags": "",
     "notes": [
      "Check before it goes public: product claims around 25:40, agency volume around 10:40, company growth figures around 8:20, and a personal family detail around 2:10.",
-     "A full camera-quality render (150 Mbps) is finishing tonight and replaces this file. YouTube captions (.srt) are on Adrian's PC next to the render."
+     "The Drive file is the camera-quality 4K render (27 GB, too big for Slack). YouTube captions (.srt) are on Adrian's PC next to the render."
     ],
     "drive": "https://drive.google.com/file/d/1ocd7ouB1OHbHjbizpA7cmiWUMPQ3w5WY/view"
    },
