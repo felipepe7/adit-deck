@@ -70,7 +70,12 @@ const WEEKS = [
     "thought": "New followers meet the person before the team. Joe speaks straight to the agent who feels stuck and shows there's a culture and a system to plug into, which is the test for every post: does it make a good agent want to visit the office?",
     "cta": "Send Joe a message to come see the Irvine office on a Thursday.",
     "tags": "#JoeMorales #Leadership #FinancialServices #CareerGrowth #Mindset #IrvineCA",
-    "drive": "https://drive.google.com/file/d/1n21MfuahO8Qjmzp7r7-zumMcs_c63XZk/view"
+    "drive": "https://drive.google.com/file/d/1n21MfuahO8Qjmzp7r7-zumMcs_c63XZk/view",
+    "covers": [
+     "light",
+     "dark",
+     "navy"
+    ]
    },
    {
     "id": "wed-mot1",
@@ -121,7 +126,12 @@ const WEEKS = [
     "notes": [
      "Version 2, re-cut with B-roll no other reel uses. The first cut is superseded."
     ],
-    "drive": "https://drive.google.com/file/d/1N7D8qxB8dHkbPPgjkQpxENXhaGM_0Tqt/view"
+    "drive": "https://drive.google.com/file/d/1N7D8qxB8dHkbPPgjkQpxENXhaGM_0Tqt/view",
+    "covers": [
+     "light",
+     "dark",
+     "navy"
+    ]
    },
    {
     "id": "fri-jason",
@@ -173,6 +183,11 @@ const WEEKS = [
     "drive": "https://drive.google.com/file/d/1NAWDHhxWHyudgvshX7kXhztxnrAxuKpW/view",
     "notes": [
      "Last name spelling (Haglin) is not confirmed yet, so the on-screen title uses his first name only."
+    ],
+    "covers": [
+     "light",
+     "dark",
+     "navy"
     ]
    }
   ],
@@ -221,12 +236,18 @@ const WEEKS = [
     ],
     "thought": "The whole talk in one place for anyone who found Joe through a reel. Every word he says is kept; only the half word at the very start and the silence after his last line were trimmed. The camera was vertical, so the frame sits centered in 16:9 over a soft blurred fill, with a navy and gold title card, name super and end card.",
     "cta": "If you want a team that will train you and back you, come visit the office and see it for yourself.",
-    "tags": "",
+    "tags": "#JoeMorales #FinancialServices #InsuranceAgent #Leadership #Mindset #FirstGeneration #GFI #Irvine",
     "notes": [
      "Check before it goes public: product claims around 25:40, agency volume around 10:40, company growth figures around 8:20, and a personal family detail around 2:10.",
-     "The Drive file is the camera-quality 4K render (27 GB, too big for Slack). YouTube captions (.srt) are on Adrian's PC next to the render."
+     "The Drive file is the camera-quality 4K render (27 GB, too big for Slack). YouTube captions (.srt) are on Adrian's PC next to the render.",
+     "Instagram long form: a vertical 9:16 version of this full talk is in production on Adrian's PC (same cut, every word kept). It posts to IG the same day as YouTube once Felipe approves."
     ],
-    "drive": "https://drive.google.com/file/d/1ocd7ouB1OHbHjbizpA7cmiWUMPQ3w5WY/view"
+    "drive": "https://drive.google.com/file/d/1ocd7ouB1OHbHjbizpA7cmiWUMPQ3w5WY/view",
+    "covers": [
+     "light",
+     "dark",
+     "navy"
+    ]
    },
    {
     "id": "wed-mot2",
@@ -274,7 +295,12 @@ const WEEKS = [
     "thought": "Joe's past is the most relatable thing he has. A first-generation agent who wants to build something for the family sees himself in this story and in the room behind it.",
     "cta": "If you're the one in your family who's ready to change the last name, you don't have to do it alone. Come see the room for yourself at the GFI Irvine office, and follow @joebmorales.",
     "tags": "#firstgeneration #legacy #americandream #financialservices #GFI #Irvine",
-    "drive": "https://drive.google.com/file/d/1vJ3uOyrYvzTsqYpEATcnSXXPg3whgvIE/view"
+    "drive": "https://drive.google.com/file/d/1vJ3uOyrYvzTsqYpEATcnSXXPg3whgvIE/view",
+    "covers": [
+     "light",
+     "dark",
+     "navy"
+    ]
    },
    {
     "id": "fri-lane",
@@ -326,6 +352,11 @@ const WEEKS = [
     "drive": "https://drive.google.com/file/d/1LQEZofiS0wMRoB7ApVMUXr1EP-1lqNdt/view",
     "notes": [
      "Last name spelling (Turley) is not confirmed yet, so the on-screen title uses first names only."
+    ],
+    "covers": [
+     "light",
+     "dark",
+     "navy"
     ]
    }
   ],
@@ -395,7 +426,12 @@ const WEEKS = [
     "thought": "Discipline as a choice: Joe turned down a steady sheriff's department job at 23 to take the harder road. It speaks to agents weighing safe against possible.",
     "cta": "If you're an agent who's done with the easy route, come see the room for yourself at the GFI Irvine office.",
     "tags": "#discipline #mindset #financialservices #insuranceagent #GFI #Irvine",
-    "drive": "https://drive.google.com/file/d/15ako5U8OasehZNfKBdLmFXyXb7rt5dAA/view"
+    "drive": "https://drive.google.com/file/d/15ako5U8OasehZNfKBdLmFXyXb7rt5dAA/view",
+    "covers": [
+     "light",
+     "dark",
+     "navy"
+    ]
    },
    {
     "id": "wed-green",
@@ -446,6 +482,11 @@ const WEEKS = [
     "drive": "https://drive.google.com/file/d/138BnMcdRqcApfp9kjASmziTMFq0DEFk0/view",
     "notes": [
      "He never says his name on camera. Waiting on his name for the title and file name."
+    ],
+    "covers": [
+     "light",
+     "dark",
+     "navy"
     ]
    },
    {
@@ -497,7 +538,12 @@ const WEEKS = [
     "notes": [
      "Christmas Day. Confirm we still post or move it."
     ],
-    "drive": "https://drive.google.com/file/d/1KxUoBzE4gaDgLTsPJGo7LfoB5biX1WEe/view"
+    "drive": "https://drive.google.com/file/d/1KxUoBzE4gaDgLTsPJGo7LfoB5biX1WEe/view",
+    "covers": [
+     "light",
+     "dark",
+     "navy"
+    ]
    }
   ],
   "close": {
@@ -569,7 +615,12 @@ const WEEKS = [
     "notes": [
      "Confirm the 72,000 agents figure before posting."
     ],
-    "drive": "https://drive.google.com/file/d/1OvErfPR6gZYjyGl7VByfEahiCvE29aDV/view"
+    "drive": "https://drive.google.com/file/d/1OvErfPR6gZYjyGl7VByfEahiCvE29aDV/view",
+    "covers": [
+     "light",
+     "dark",
+     "navy"
+    ]
    }
   ],
   "close": {

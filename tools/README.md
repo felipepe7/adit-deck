@@ -56,3 +56,13 @@ A carousel day whose `slides` include an `.mp4` (the motion version) shows that 
     python3 tools/waitlist_patch.py "<reel v1>.mp4" out.mp4 --detect-only
 
 It needs the fonts, Font Awesome and the flat Adit logo from `Adit Reel Work/josh/dm/pipeline/adit_reel_pipeline.tgz`, unpacked into a `pipe/` folder next to the script (`pipe/fonts`, `pipe/fa`, `pipe/broll`), plus numpy, scipy and Pillow. Run one reel at a time on a small machine; each run holds about 1.4 GB. Re-versioned Nov 1: C7673, C7674, C7675, C7680, C7681, C7683. The prize line comes from the `PRIZE` environment variable (default `$10,000`, so the line reads "$10,000 in prizes"); on Nov 2 all six were re-cut from the v1 originals with `$10,000`, plus C7682 (the tech tier list, TikTok Nov 3). `tools/pipe/` is git-ignored.
+
+# Joe Morales calendar
+
+Same refresh, pointed at Joe's calendar with `--cal joemorales/calendar`. Pull the same Metricool files from brand id `8257193` (Joe Morales), from `2026-12-07T00:00:00-08:00` to now, into their own folder (no group sheets):
+
+    node tools/refresh.mjs --cal joemorales/calendar --in <folder of Joe's pulls>
+
+It writes `joemorales/calendar/stats.js`, plus Joe's own `post-map.json` and `last-refresh.json` next to it (Adit's map in `tools/` is never touched). Commit those three and push to main. A post shows as Posted on Joe's calendar as soon as it has numbers.
+
+The Content Bank (every filmed piece still to be made) lives in `joemorales/calendar/bank.js`. When a bank item is finished, move it into a week in `weeks.js` and drop it from the bank.

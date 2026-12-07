@@ -16,12 +16,14 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const CAL = path.join(ROOT, "calendar");
-const MAP_FILE = path.join(ROOT, "tools", "post-map.json");
-const REPORT_FILE = path.join(ROOT, "tools", "last-refresh.json");
-
 const argv = process.argv.slice(2);
 const arg = k => { const i = argv.indexOf("--" + k); return i >= 0 ? argv[i + 1] : null; };
+/* --cal picks which calendar to refresh (default: Adit's calendar/). Other calendars keep their own post map and report next to their stats.js. */
+const CAL_DIR = arg("cal") || "calendar";
+const CAL = path.join(ROOT, CAL_DIR);
+const OWN = CAL_DIR !== "calendar";
+const MAP_FILE = OWN ? path.join(CAL, "post-map.json") : path.join(ROOT, "tools", "post-map.json");
+const REPORT_FILE = OWN ? path.join(CAL, "last-refresh.json") : path.join(ROOT, "tools", "last-refresh.json");
 const IN = arg("in");
 if (!IN) { console.error("Missing --in <folder>"); process.exit(1); }
 const NOW = arg("now") || new Date().toISOString();
