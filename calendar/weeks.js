@@ -583,7 +583,7 @@ const WEEKS = [
     close: { kind: "thanks" }
   },
   {
-    id: "nov-16", n: 8, tab: "Nov 16", range: "Nov 16 to 20", state: "Planned",
+    id: "nov-16", n: 8, tab: "Nov 16", range: "Nov 16 to 20", state: "Posted",
     theme: "Black Friday Push + 2 Weeks to the Challenge",
     cover: { big: "NOV 16", to: "TO NOV 20", year: "2026" },
     summary: "5 posts, one a day Monday to Friday. Cindi James proved real people beat talking heads, so the week leans on partners and doctors: Blake's Black Friday deal, Dr. Jesse Cook's story from Missouri, and Josh's two most saveable cuts in between.",
@@ -679,7 +679,7 @@ const WEEKS = [
     }
   },
   {
-    id: "nov-23", n: 9, tab: "Nov 23", range: "Nov 23 to 28", state: "Planned",
+    id: "nov-23", n: 9, tab: "Nov 23", range: "Nov 23 to 28", state: "Posted",
     theme: "Black Friday Week with Dr. Jesse Cook",
     cover: { big: "NOV 23", to: "TO NOV 28", year: "2026" },
     summary: "Black Friday is here. One post a day, Tuesday to Friday, all four from Dr. Jesse Cook's Missouri shoot: a real chiropractor on why calls get missed and what fixed it. Every post asks for one thing, comment DEMO, and posts as a collab with @dr.jesse_cook. Saturday adds a bonus: a behind-the-scenes teaser from Dr. Rita's winning office at Breeze Orthodontics.",
@@ -795,14 +795,14 @@ const WEEKS = [
     }
     },
   {
-    id: "nov-30", n: 10, tab: "Nov 30", range: "Nov 30 to Dec 3", state: "Planned",
-    theme: "Dr. Jesse, Part Two: Trust, Reviews and Patients Who Come Back",
+    id: "nov-30", n: 10, tab: "Nov 30", range: "Nov 30 to Dec 3", state: "Posted",
+    theme: "GNYDM: Live From Booth 2914",
     cover: { big: "NOV 30", to: "TO DEC 3", year: "2026" },
-    summary: "Four more reels from Dr. Jesse Cook's Missouri shoot, Monday to Thursday, plus Phillip Spain's trade show reel going out live from GNYDM Booth 2914 on Monday. Monday closes Black Friday, Tuesday is Arnold's S tier to F tier list from GNYDM (the only post that day), and Wednesday and Thursday cover retention and no-shows. Every Dr. Jesse post is a collab with @dr.jesse_cook and ends on one comment word.",
+    summary: "GNYDM week. Phillip Spain's trade show reel went out live from Booth 2914 on Monday and Arnold's S tier to F tier list went out Tuesday. The three Dr. Jesse reels planned for Mon, Wed and Thu did not go out while the team was at the show, so they are still ready to post.",
     glanceNote: "Same doctor, new problems. Last week was about missed calls. This week is what keeps a small-town practice full: trusting AI, Google reviews, patients who drift away and patients who forget. Each reel has its own comment word so we can see which topic pulls the most demo requests.",
     media: "media/w7/",
     days: [
-      { id: "mon", day: "Monday", short: "Mon", date: "11/30", status: "Ready", format: "Reel · 26s · Doctor story · 10:00 AM PT · Collab · Black Friday ends",
+      { id: "mon", day: "Monday", short: "Mon", date: "11/30", status: "Not posted", format: "Reel · 26s · Doctor story · 10:00 AM PT · Collab · Black Friday ends",
         title: "I Was Skeptical About AI", bucket: "Doctor Story / Objection", video: true, covers: ["light", "dark", "blue"],
         talent: "Dr. Jesse Cook, Cook Chiropractic",
         drive: "https://drive.google.com/file/d/1LCiQ5h5gHd6pULLL0jj6i5cbPJcaWsDw/view?usp=drive_link",
@@ -816,11 +816,12 @@ const WEEKS = [
         cta: "Comment DEMO and a team member at Adit will reach out today 👇",
         tags: "#Chiropractic #Chiropractor #AI #SmallTownPractice #PatientExperience #BlackFriday #Adit",
         manychat: "Black Friday DEMO flow (last day): every DEMO comment gets the demo booking link by DM. Switch the flow to the regular DEMO offer at midnight.",
-        notes: ["Final cut (Nov 25): Adit logo watermark, branded Adit captions, Cook Chiropractic + Adit outro.", "Instagram as a collab with @dr.jesse_cook 10:00 AM PT, Facebook 10:15, LinkedIn 10:30, YouTube Short 10:45. Share to stories at 5 PM with a 'deal ends tonight' sticker."],
+        notes: ["Did not go out (nothing published on any platform). Still ready to schedule, minus the Black Friday line in the caption.", "Final cut (Nov 25): Adit logo watermark, branded Adit captions, Cook Chiropractic + Adit outro.", "Instagram as a collab with @dr.jesse_cook 10:00 AM PT, Facebook 10:15, LinkedIn 10:30, YouTube Short 10:45. Share to stories at 5 PM with a 'deal ends tonight' sticker."],
         ask: "Comment DEMO" },
       { id: "mon2", day: "Monday", short: "Mon", date: "11/30", status: "Posted", format: "Reel · 52s · Trade show · GNYDM Booth 2914 · 10:04 AM PT",
         title: "Everything. Connected.", bucket: "Event / Product", video: true, covers: ["light"],
         talent: "Phillip Spain, Head of Dental Trade Shows + Partnerships",
+        ig: "https://www.instagram.com/reel/DgYBLh3zYBX/",
         drive: "https://drive.google.com/file/d/1x49poOsduwI77hRe0Kg8eSnQCYK3TTij/view",
         hook: "You don't need to rip out your practice management software 🦷",
         caption: [
@@ -834,9 +835,10 @@ const WEEKS = [
         manychat: "SOFTWARE: Phillip's original CTA from the reel. Every SOFTWARE comment should get a DM and a reach-out from the team today.",
         notes: ["Final cut (Nov 30): iPhone booth opener with 3, 2, 1 countdown, GNYDM logo top left throughout, Booth 2914 end card.", "Cover: White \"Everything. Connected.\" (Phillip with Adit's feature list), picked by Felipe.", "Published Mon Nov 30 at 10:04 AM PT via Metricool: Instagram Reel, Facebook Reel, TikTok and YouTube Short, White cover set as the thumbnail on every platform."],
         ask: "Comment SOFTWARE" },
-      { id: "tue-arnold", day: "Tuesday", short: "Tue", date: "12/1", status: "Scheduled", format: "Reel · 1:44 · Tier list · GNYDM Booth 2914 · 5:30 AM PT",
+      { id: "tue-arnold", day: "Tuesday", short: "Tue", date: "12/1", status: "Posted", format: "Reel · 1:44 · Tier list · GNYDM Booth 2914 · 11:45 AM PT",
         title: "Arnold Rates Dental Trends: S Tier to F Tier", bucket: "Event / Tier List", video: true, covers: ["light", "dark", "blue"],
         talent: "Arnold Silva, Adit",
+        ig: "https://www.instagram.com/reel/DgazlmBubcu/",
         drive: "https://drive.google.com/file/d/1mjMzwfRUIDPnACh0X_rhqI0edfJ-Iv7K/view",
         hook: "Arnold rated your favorite dental office tools AND New York City 🗽🦷",
         caption: [
@@ -851,9 +853,9 @@ const WEEKS = [
         cta: "Comment DEMO 👇🏻",
         tags: "#Adit #GNYDM #GreaterNewYorkDentalMeeting #DentalOffice #DentalPractice #DentalMarketing #DentalSoftware #TierList #NYC #NYPizza #TimesSquare #NewYorkFood",
         manychat: "DEMO: every DEMO comment gets the demo questions by DM.",
-        notes: ["Final cut V7 (Dec 1): Adit NEWS cold open, tier board with split-screen graphics, Times Square drum video, Adit logo for the SSS pick, drone outro with Comment DEMO.", "Cover: Ranking Board (White), picked by Felipe.", "Scheduled Tue Dec 1 via Metricool: Instagram Reel 5:30 AM PT (8:30 AM ET), Facebook Reel 6:30 AM PT, TikTok 7:00 AM PT, YouTube Short 1:00 PM PT. The only Adit post today."],
+        notes: ["Final cut V7 (Dec 1): Adit NEWS cold open, tier board with split-screen graphics, Times Square drum video, Adit logo for the SSS pick, drone outro with Comment DEMO.", "Cover: Ranking Board (White), picked by Felipe.", "Published Tue Dec 1 via Metricool: Facebook Reel and TikTok 11:46 AM PT, YouTube Short 11:48 AM PT, Instagram Reel re-posted in full quality at 12:09 PM PT. The only Adit post that day."],
         ask: "Comment DEMO" },
-      { id: "wed", day: "Wednesday", short: "Wed", date: "12/2", status: "Ready", format: "Reel · 27s · Doctor story · 10:00 AM PT · Collab",
+      { id: "wed", day: "Wednesday", short: "Wed", date: "12/2", status: "Not posted", format: "Reel · 27s · Doctor story · 10:00 AM PT · Collab",
         title: "The Patient Who Quietly Disappears", bucket: "Doctor Story / Retention", video: true, covers: ["light", "dark", "blue"],
         talent: "Dr. Jesse Cook, Cook Chiropractic",
         drive: "https://drive.google.com/file/d/1wBSV463g4R7OJmxphWHV4EU0MTO5ySht/view?usp=drive_link",
@@ -867,9 +869,9 @@ const WEEKS = [
         cta: "Comment RETURN 👇",
         tags: "#PatientRetention #Chiropractic #CarePlan #PracticeGrowth #DentalPractice #Adit",
         manychat: "New RETURN flow: every RETURN comment gets a short note on Adit's recall and follow-up texts plus the demo booking link by DM.",
-        notes: ["Final cut (Nov 25): Adit logo watermark, branded Adit captions, Cook Chiropractic + Adit outro.", "Instagram as a collab with @dr.jesse_cook 10:00 AM PT, Facebook 10:15, LinkedIn 10:30, YouTube Short 10:45."],
+        notes: ["Did not go out (nothing published on any platform). Still ready to schedule.", "Final cut (Nov 25): Adit logo watermark, branded Adit captions, Cook Chiropractic + Adit outro.", "Instagram as a collab with @dr.jesse_cook 10:00 AM PT, Facebook 10:15, LinkedIn 10:30, YouTube Short 10:45."],
         ask: "Comment RETURN" },
-      { id: "thu", day: "Thursday", short: "Thu", date: "12/3", status: "Ready", format: "Reel · 27s · Doctor story · 10:00 AM PT · Collab",
+      { id: "thu", day: "Thursday", short: "Thu", date: "12/3", status: "Not posted", format: "Reel · 27s · Doctor story · 10:00 AM PT · Collab",
         title: "Reminders That Actually Work", bucket: "Doctor Story / No-Shows", video: true, covers: ["light", "dark", "blue"],
         talent: "Dr. Jesse Cook, Cook Chiropractic",
         drive: "https://drive.google.com/file/d/1xS36uz9qeUyrU9CV4pwnS8uBu2mI0-s8/view?usp=drive_link",
@@ -883,7 +885,7 @@ const WEEKS = [
         cta: "Comment REMIND 👇",
         tags: "#NoShows #AppointmentReminders #Chiropractic #DentalOffice #FrontDesk #Adit",
         manychat: "New REMIND flow: every REMIND comment gets a quick look at two-way text reminders plus the demo booking link by DM.",
-        notes: ["Final cut (Nov 25): Adit logo watermark, branded Adit captions, Cook Chiropractic + Adit outro.", "Instagram as a collab with @dr.jesse_cook 10:00 AM PT, Facebook 10:15, LinkedIn 10:30, YouTube Short 10:45."],
+        notes: ["Did not go out (nothing published on any platform). Still ready to schedule.", "Final cut (Nov 25): Adit logo watermark, branded Adit captions, Cook Chiropractic + Adit outro.", "Instagram as a collab with @dr.jesse_cook 10:00 AM PT, Facebook 10:15, LinkedIn 10:30, YouTube Short 10:45."],
         ask: "Comment REMIND" }
     ],
     close: {
@@ -894,7 +896,76 @@ const WEEKS = [
         { k: "Collab", v: "Accept the collab invites so all four reels land on both @get_adit and @dr.jesse_cook." },
         { k: "Tier list", v: "Tuesday's reel asks for NYC food and place recommendations. Reply to the best ones so they can show up on the next tier list." }
       ],
-      next: "Next week: the first Monday leaderboard of the December challenge."
+      next: "Next week: the Puro Flow Media Podcast with Dr. Dua and Laurie kicks off the December Review Challenge."
+    }
+  },
+  {
+    id: "dec-4", n: 11, tab: "Dec 4", range: "Dec 4 to Dec 10", state: "Posted",
+    theme: "Puro Flow Media Podcast x Adit: Google Review Challenge Part 2",
+    cover: { big: "DEC 4", to: "TO DEC 10", year: "2026" },
+    summary: "The Puro Flow Media Podcast with Dr. Dua Farhoud and Laurie Umandal, sponsored by Adit, launches December's Google Review Challenge. The first cut went out Saturday. Tuesday's recut (cleaner intro, Laurie's full intro line, 4K Dr. Ahn clips) went out on every platform, then a full-quality Instagram version with three collaborators and the HD cover.",
+    glanceNote: "One podcast, three posts. Saturday's first cut, Tuesday's recut on Facebook, LinkedIn and YouTube, and Tuesday night's Instagram Reel as a collab with Felipe, Dr. Dua and Laurie so it lands on all four profiles.",
+    media: "media/w8/",
+    days: [
+      { id: "sat", day: "Saturday", short: "Sat", date: "12/5", status: "Posted", format: "Reel · Podcast · 2:14 PM PT · Collab x2",
+        title: "Win a Full Rebrand: Dr. Dua + Laurie on the Puro Flow Media Podcast", bucket: "Podcast / Review Challenge", video: true,
+        talent: "Dr. Dua Farhoud and Laurie Umandal, hosted by Felipe Toscano",
+        ig: "https://www.instagram.com/reel/DglU9ykM0n-/",
+        drive: "https://drive.google.com/drive/folders/1vYA5sgZG9yQJwGy1IX8i8lVpVZnfMVh2",
+        hook: "It already started 🏆",
+        caption: [
+          "The Puro Flow Media Podcast sat down with Dr. Dua (@doctor.dua) and Laurie (@laurieumandal), one of the top office managers in the country. This episode was brought to you by Adit 💙",
+          "The Adit Google Review Challenge is live now. Final tallies are counted December 31. 🥇 a full office rebrand, 🥈 a slightly smaller content package, 🥉 professional headshots.",
+          "Comment CHALLENGE and answer the questions in your DMs to enter 👇🏻"
+        ],
+        thought: "An office manager and a dentist explaining the challenge in their own words does what a graphic can't: it shows a practice like yours talking about it. The podcast format also introduces Adit TV.",
+        cta: "Comment CHALLENGE 👇🏻",
+        tags: "#Adit #AditTV #GoogleReviews #ReviewChallenge #DentalOfficeManager #DentalPractice #PuroFlowMedia #Podcast",
+        manychat: "Review Challenge: IG Entry Flow. Every CHALLENGE comment gets the entry DM.",
+        notes: ["Published Sat Dec 5 via Metricool: Instagram Reel at 2:14 PM PT as a collab with @felipepe7 and @laurieumandal, Facebook Reel 2:14 PM PT, LinkedIn 2:15 PM PT.", "Facebook: facebook.com/reel/999814302751364 · LinkedIn: linkedin.com/feed/update/urn:li:ugcPost:7535104974507196417", "TikTok blocked the upload as high spam risk, so it isn't on TikTok.", "This first cut and its caption still mention C.O.D.E. Tuesday's versions remove it."],
+        ask: "Comment CHALLENGE" },
+      { id: "tue", day: "Tuesday", short: "Tue", jump: "Tue PM", date: "12/8", status: "Posted", format: "Reel · 1:29 · Podcast · 6:12 PM PT",
+        title: "Google Review Challenge Part 2: Dr. Dua + Laurie (Recut)", bucket: "Podcast / Review Challenge", video: true,
+        talent: "Dr. Dua Farhoud and Laurie Umandal, hosted by Felipe Toscano",
+        drive: "https://drive.google.com/file/d/1CAoZqn5Zhvf20bs122L3Z3PwFMRF141U/view",
+        hook: "Puro Flow Media had Dr. Dua Farhoud and Laurie Umandal on the podcast, sponsored by Adit 🎙️",
+        caption: [
+          "Puro Flow Media had Dr. Dua Farhoud and Laurie Umandal on the podcast, sponsored by Adit 🎙️ And since it's December, the Google Review Challenge Part 2 is officially ON! 🏆",
+          "How to win: ✅ Comment the word CHALLENGE ✅ Fill out your info with the chatbot and send a snapshot of your Google Business page ✅ Get your patients, friends and family to leave you Google reviews ✅ The office with the most new reviews by Dec 31 wins",
+          "🥇 A full rebrand of your office (reels, YouTube videos, graphics, carousels, you name it) 🥈 A slightly smaller package 🥉 Professional headshots"
+        ],
+        thought: "The recut leads with the people and the prize, spells out how to win step by step, and drops every C.O.D.E. reference so it reads as an Adit challenge first.",
+        cta: "Comment CHALLENGE 👇",
+        tags: "",
+        manychat: "Review Challenge: IG Entry Flow. Every CHALLENGE comment gets the entry DM.",
+        notes: ["Published Tue Dec 8 at 6:12 PM PT via Metricool on Facebook, LinkedIn and YouTube Shorts (plus an Instagram Reel that was replaced the same night by the full-quality version, see Tue Night).", "Facebook: facebook.com/reel/40443280498652394 · LinkedIn: linkedin.com/feed/update/urn:li:ugcPost:7536251942767898626 · YouTube: youtube.com/shorts/9mEB0npuEIs", "Edits from the first cut: \"CEO and\" trimmed from Felipe's intro, Laurie's \"who's actually from New Orleans\" line restored, the slip before \"slightly\" removed, Dr. Rita's shot held longer, Dr. Ahn's clips rebuilt from the 4K originals.", "TikTok blocked it twice as high spam risk. Needs a manual upload from the TikTok app."],
+        ask: "Comment CHALLENGE" },
+      { id: "tue2", day: "Tuesday", short: "Tue", jump: "Tue Night", date: "12/8", status: "Posted", format: "Reel · 1:29 · Podcast · 7:13 PM PT · Collab x3", covers: ["light"],
+        title: "Google Review Challenge Part 2: Instagram, Full Quality", bucket: "Podcast / Review Challenge", video: true,
+        talent: "Dr. Dua Farhoud and Laurie Umandal, hosted by Felipe Toscano",
+        ig: "https://www.instagram.com/reel/DgtloC9OlAd/",
+        drive: "https://drive.google.com/file/d/1pMuii79X809I0JrH5VKMXLfskauHkkji/view",
+        hook: "Puro Flow Media had Dr. Dua Farhoud and Laurie Umandal on the podcast, sponsored by Adit 🎙️",
+        caption: [
+          "Puro Flow Media had Dr. Dua Farhoud and Laurie Umandal on the podcast, sponsored by Adit 🎙️ And since it's December, the Google Review Challenge Part 2 is officially ON! 🏆",
+          "How to win: comment CHALLENGE, fill out your info with the chatbot and send a snapshot of your Google Business page, then get your patients, friends and family to leave you Google reviews. The office with the most new reviews by Dec 31 wins.",
+          "The challenge already started. Comment CHALLENGE below to enter 👇"
+        ],
+        thought: "Same recut, posted as a collab with @felipepe7, @doctor.dua and @laurieumandal so it shows on all four profiles and reaches their audiences, with the HD Felipe Hero cover.",
+        cta: "Comment CHALLENGE 👇",
+        tags: "",
+        manychat: "Review Challenge: IG Entry Flow. Every CHALLENGE comment gets the entry DM.",
+        notes: ["Published Tue Dec 8 at 7:13 PM PT via Metricool from the full-quality 1080×1920 master.", "Collaborators: @felipepe7, @doctor.dua and @laurieumandal (each needs to accept the invite).", "Cover: Option H Felipe Hero, rebuilt in HD with only the adit TV badge.", "The 6:12 PM Instagram Reel of the same video is still live on @get_adit and has C.O.D.E. on its end card. Felipe to decide whether to delete it."],
+        ask: "Comment CHALLENGE" }
+    ],
+    close: {
+      kind: "asks",
+      title: "What we need from the Adit team",
+      items: [
+        { k: "Share", v: "Share Tuesday night's Reel to your stories. Every CHALLENGE comment gets the entry DM automatically." },
+        { k: "TikTok", v: "TikTok keeps blocking these uploads from our scheduler. Posting Tuesday's reel from the TikTok app gets it live." }
+      ],
+      next: "Next: the first December leaderboard, plus the three Dr. Jesse reels that are still ready to go."
     }
   }
 ];
