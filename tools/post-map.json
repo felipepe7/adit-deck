@@ -97,7 +97,8 @@
     "https://www.linkedin.com/feed/update/urn:li:share:7526316030244179969",
     "https://www.tiktok.com/@get_adit/video/7712940798542695694",
     "https://www.facebook.com/reel/840929622448521/",
-    "https://www.youtube.com/watch?v=8gAZBOG1YKc"
+    "https://www.youtube.com/watch?v=8gAZBOG1YKc",
+    "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532168857248051200"
   ],
   "oct-26/mon": {
     "ig": "https://www.instagram.com/p/De_BzIGlSJG/",
@@ -200,18 +201,21 @@
   "nov-16/tue": {
     "ig": "https://www.instagram.com/reel/Df40sBVCYUN/",
     "fb": "https://www.facebook.com/reel/2536052417152540/",
-    "yt": "https://www.youtube.com/watch?v=q2Gd1J3n3co"
+    "yt": "https://www.youtube.com/watch?v=q2Gd1J3n3co",
+    "li": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528918418129833984"
   },
   "nov-23/wed": {
     "ig": "https://www.instagram.com/reel/DgLWRTaKDQ0/",
     "fb": "https://www.facebook.com/reel/1791051465458192/",
-    "yt": "https://www.youtube.com/watch?v=8bcRde-QuPE"
+    "yt": "https://www.youtube.com/watch?v=8bcRde-QuPE",
+    "li": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531463294461562880"
   },
   "nov-23/fri2": {
     "ig": "https://www.instagram.com/reel/DgP8X8it4KJ/",
     "fb": "https://www.facebook.com/reel/2500623103678021/",
     "tt": "https://www.tiktok.com/@get_adit/video/7712920697315560717",
-    "yt": "https://www.youtube.com/watch?v=sc4uAVHDWI0"
+    "yt": "https://www.youtube.com/watch?v=sc4uAVHDWI0",
+    "li": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532157996357894144"
   },
   "nov-23/sat": {
     "ig": "https://www.instagram.com/reel/DgTjBbnycdF/",
@@ -230,5 +234,25 @@
     "fb": "https://www.facebook.com/reel/2410239723076461/",
     "tt": "https://www.tiktok.com/@get_adit/video/7714424285418360078",
     "yt": "https://www.youtube.com/watch?v=4Hf8pg64qiw"
+  },
+  "nov-23/wed-jaime": {
+    "ig": "https://www.instagram.com/reel/DgLp4x6PF-U/"
+  },
+  "nov-30/tue-wecapture": {
+    "ig": "https://www.instagram.com/p/DgbE6XERBNp/"
+  },
+  "nov-30/thu-jaime": {
+    "ig": "https://www.instagram.com/reel/DggdCGXRgyC/"
+  },
+  "dec-4/tue2": {
+    "ig": "https://www.instagram.com/reel/DgtloC9OlAd/"
+  },
+  "dec-4/tue": {
+    "fb": "https://www.facebook.com/reel/40443280498652394/",
+    "li": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536251942767898626"
+  },
+  "dec-4/sat": {
+    "fb": "https://www.facebook.com/reel/999814302751364/",
+    "li": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535104974507196417"
   }
 }
